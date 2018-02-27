@@ -1,7 +1,12 @@
 # Installation Steps
 ## Prerequisites
 1. [Install Docker](https://www.docker.com/community-edition#/download)
-1. (On OS X) [Install python via homebrew](http://docs.python-guide.org/en/latest/starting/install/osx). (Some functions require that the TLS version not be less than 1.2, adding complexities to a standard installation, but automatic when installing via homebrew)
+1. On OS X, a version of python built with support for TLS 1.2 is required, unfortunately neither the version packaged with OS X, nor the version available via [python.org](https://www.python.org) have this:
+    * [Install Xcode](https://itunes.apple.com/us/app/xcode/id497799835)
+    * Install Xcode command-line tools (from an open terminal window): `xcode-select --install`
+    * [Install homebrew](https://brew.sh)
+    * [Install python via homebrew](http://docs.python-guide.org/en/latest/starting/install/osx).
+    
 ## Install
 `pip2 install --upgrade git+ssh://git@github.com/broadinstitute/HydrantFC.git`
 ## Post-installation
