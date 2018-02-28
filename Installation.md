@@ -1,7 +1,7 @@
 # Installation Steps
 ## Prerequisites
 * [Install Docker](https://www.docker.com/community-edition#/download)
-* [Python 2.7 (3 is coming!)](https://www.python.org/downloads)
+* [Python 2/3](https://www.python.org/downloads)
 ## Install
 `pip install --upgrade git+ssh://git@github.com/broadinstitute/HydrantFC.git`
 ## Optional Post-Installation steps
