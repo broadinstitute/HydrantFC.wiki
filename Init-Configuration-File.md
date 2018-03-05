@@ -13,7 +13,7 @@ Tag=<Docker tag>
 ```
 `<taskname>` is the name of the `task` section within the WDL, as well as the task folder and Docker repo (the latter two only if the `Image` field is undefined).
 
-If an `Image` field is defined, no task directory will be created for the named task, but the task will be in the WDL with the specified image in its `runtime` section. _**All other fields will be ignored.**_
+**(4.0.a3)** If an `Image` field is defined, no task directory will be created for the named task, but the task will be in the WDL with the specified image in its `runtime` section. _**All other fields will be ignored.**_
 
 If the `Src` field is defined, the indicated file or contents of the indicated directory will be copied to the `src` directory of the task.
 
